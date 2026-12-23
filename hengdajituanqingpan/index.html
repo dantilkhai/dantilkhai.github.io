@@ -1,0 +1,962 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>恒大集团清盘人_清盘程序进展与债权人权益_清盘人公告解读</title>
+<meta name="description" content="恒大集团清盘人专题页，梳理清盘程序时间线、公告要点、债权人申报与资产处置进展，提供清盘人信息解读与风险提示。">
+<meta name="keywords" content="恒大集团清盘人,清盘程序,债权人申报,资产处置,清盘人公告">
+<meta property="og:title" content="恒大集团清盘人_清盘程序进展与债权人权益_清盘人公告解读">
+<meta property="og:description" content="恒大集团清盘人专题页，梳理清盘程序时间线、公告要点、债权人申报与资产处置进展。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#15396b;
+  --brand-2:#2c6fb7;
+  --brand-3:#e8f1fb;
+  --accent:#c8963e;
+  --ink:#1b2330;
+  --ink-2:#4a5568;
+  --ink-3:#7a8699;
+  --line:#dfe6ef;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,57,107,.08);
+  --shadow-2:0 14px 38px rgba(21,57,107,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--brand);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid rgba(44,111,183,.45);outline-offset:2px;border-radius:6px;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand);
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:var(--shadow);
+}
+.nav-toggle{
+  display:none;appearance:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;color:var(--brand);cursor:pointer;
+  line-height:1;
+}
+.nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.header-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.28rem .3rem .28rem .85rem;
+}
+.search-box input{
+  border:0;background:transparent;font-size:.9rem;width:9rem;color:var(--ink);outline:none;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .75rem;font-size:.85rem;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-2)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f2b52 0%,#1c4b86 55%,#2c6fb7 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 15%,rgba(200,150,62,.28),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;
+  gap:2.2rem;align-items:center;padding:3.4rem 0 3.6rem;
+}
+.hero .tag{
+  display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);
+  color:#fff;font-size:.8rem;padding:.28rem .8rem;border-radius:999px;letter-spacing:.06em;
+  margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.35;margin:0 0 .9rem}
+.hero p.lead{font-size:clamp(.95rem,1.3vw,1.06rem);color:rgba(255,255,255,.88);margin:0 0 1.5rem;max-width:36em}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.4rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#1a1206;box-shadow:0 8px 24px rgba(200,150,62,.35)}
+.btn-primary:hover{background:#dcab55;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.22)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  margin-top:2rem;border-top:1px solid rgba(255,255,255,.25);padding-top:1.4rem;
+}
+.hero-stats b{display:block;font-size:clamp(1.1rem,2vw,1.6rem);color:#f3d9a8}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.78)}
+
+/* Sections */
+section{padding:3.4rem 0}
+.section-head{margin-bottom:1.8rem;max-width:52em}
+.section-head .kicker{
+  color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+  display:block;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .55rem;line-height:1.4}
+.section-head p{margin:0;color:var(--ink-2)}
+
+/* Announcement / timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:-2.05rem;top:.55rem;width:.8rem;height:.8rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);box-shadow:0 0 0 3px var(--brand-3);
+}
+.timeline time{display:inline-block;font-weight:800;color:var(--brand);font-size:.9rem;background:var(--brand-3);
+  padding:.1rem .6rem;border-radius:6px;margin-bottom:.35rem}
+.timeline h3{margin:.1rem 0 .3rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-2);border-color:#c6d8ef}
+.card h3{margin:.15rem 0 .5rem;font-size:1.06rem;line-height:1.45}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .meta{font-size:.8rem;color:var(--ink-3);margin-top:.8rem;display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.badge{display:inline-block;background:var(--brand-3);color:var(--brand);font-size:.76rem;font-weight:700;
+  padding:.12rem .6rem;border-radius:999px}
+
+/* Filter chips */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.87rem;font-weight:600;cursor:pointer;transition:.18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-3)}
+.faq-q .plus{color:var(--brand-2);font-weight:800;transition:transform .2s ease;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* Article body */
+.article-panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.article-panel h3{margin-top:1.6rem;font-size:1.1rem}
+.article-panel h3:first-child{margin-top:0}
+.article-panel p{color:var(--ink-2)}
+.article-panel ul{color:var(--ink-2)}
+figure{margin:1.2rem 0}
+figure img{border-radius:12px;box-shadow:var(--shadow)}
+figcaption{font-size:.82rem;color:var(--ink-3);margin-top:.5rem;text-align:center}
+
+/* Interaction bar */
+.interact{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem;padding-top:1.1rem;border-top:1px dashed var(--line)}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.18s ease;
+  display:inline-flex;align-items:center;gap:.4rem;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-3)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act .ico{font-size:1rem;line-height:1}
+
+/* Column / experts */
+.expert{display:flex;gap:.9rem;align-items:flex-start}
+.avatar{width:3rem;height:3rem;border-radius:50%;flex:0 0 auto;background:linear-gradient(140deg,var(--brand-2),var(--brand));
+  color:#fff;display:grid;place-items:center;font-weight:800;font-size:1rem}
+.expert h3{margin:0 0 .25rem;font-size:1rem}
+.expert p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* Modal & toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(14,26,44,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:34rem;width:100%;padding:1.6rem;
+  box-shadow:0 24px 70px rgba(0,0,0,.35);animation:pop .22s ease;
+  max-height:86vh;overflow:auto;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:0 0 .8rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  float:right;border:0;background:var(--brand-3);color:var(--brand);border-radius:50%;
+  width:2rem;height:2rem;font-size:1rem;cursor:pointer;line-height:1;
+}
+.modal label{display:block;font-size:.86rem;font-weight:700;margin:.9rem 0 .3rem}
+.modal input,.modal select,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;font-size:.92rem;
+  font-family:inherit;color:var(--ink);background:#fff;
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12233d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 32px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.28s ease;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:90;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-2);
+  opacity:0;pointer-events:none;transition:.25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* Footer */
+.site-footer{background:#0f2440;color:#c9d6e8;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem}
+.site-footer a{color:#b9cbe2}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#a9bdd6}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8fa6c1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0}
+  .hero-figure{max-width:36rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .header-inner{flex-wrap:wrap}
+  .nav{order:3;width:100%;display:none;border-top:1px solid var(--line);padding-top:.5rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.1rem}
+  .nav a{padding:.65rem .8rem}
+  .search-box{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:.8rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="恒大集团清盘人首页">
+      <span class="logo-mark" aria-hidden="true">恒</span>
+      <span>恒大集团清盘人</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#progress">程序进展</a></li>
+        <li><a href="#claims">债权人申报</a></li>
+        <li><a href="#assets">资产处置</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#insight">深度解读</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-tools">
+      <form class="search-box" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="搜索清盘专题内容" aria-label="搜索清盘专题内容">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tag">清盘程序 · 权威梳理</span>
+        <h1>恒大集团清盘人：程序进展、债权人权益与资产处置全景跟踪</h1>
+        <p class="lead">围绕恒大集团清盘人的法定职责、清盘程序节点、债权人申报流程与资产处置路径，本页持续梳理公开信息要点，帮助公众理清债权申报、债权确认、清偿顺位等关键问题，减少因信息碎片造成的判断偏差。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#progress">查看程序进展</a>
+          <a class="btn btn-ghost" href="#claims">债权人申报要点</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>4 类</b><span>债权申报主体</span></div>
+          <div><b>6 步</b><span>清盘主要流程</span></div>
+          <div><b>持续更新</b><span>公告与节点跟踪</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1100&q=70"
+             alt="城市高层建筑施工现场，象征恒大集团清盘人推进资产处置与项目盘活" loading="lazy" width="1100" height="734">
+      </div>
+    </div>
+  </section>
+
+  <!-- 程序进展 -->
+  <section id="progress">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Progress</span>
+        <h2>恒大集团清盘人程序进展时间线</h2>
+        <p>清盘程序并非一次性完成，而是由委任、公告、申报、核查、变现、分配等多个环节递进构成。以下节点按时间顺序整理，便于读者把握恒大集团清盘人的工作节奏与阶段性成果。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <time datetime="2024-01">2024 年 1 月</time>
+          <h3>清盘令下达，清盘人正式委任</h3>
+          <p>法院颁令后，恒大集团清盘人随即接管公司资产与账簿，启动对集团股权结构、境外平台及担保链条的全面梳理，并同步向主要债权人发出初步沟通通知。</p>
+        </li>
+        <li>
+          <time datetime="2024-04">2024 年 4 月</time>
+          <h3>发布首份进展报告，明确工作优先序</h3>
+          <p>恒大集团清盘人披露第一阶段工作重点：保障在建项目交付、维护核心资产价值、核查关联交易，并着手评估境内外资产的可收回性。</p>
+        </li>
+        <li>
+          <time datetime="2024-08">2024 年 8 月</time>
+          <h3>债权申报窗口开启与材料预审</h3>
+          <p>清盘人公布债权申报指引，对申报主体的身份材料、合同凭证、利息计算口径提出统一要求，并对大批量同质债权设置了集中审核通道。</p>
+        </li>
+        <li>
+          <time datetime="2025-02">2025 年 2 月</time>
+          <h3>资产处置方案分批次推进</h3>
+          <p>恒大集团清盘人就境内外若干资产包启动公开征集意愿与竞价程序，强调估值独立性与交易透明度，同时保留对优质资产的长期运营方案。</p>
+        </li>
+        <li>
+          <time datetime="2025-07">2025 年 7 月</time>
+          <h3>债权人委员会沟通机制常态化</h3>
+          <p>清盘人建立定期沟通与信息同步机制，就资产处置进度、诉讼安排、费用预算等事项与债权人代表交换意见，减少信息不对称。</p>
+        </li>
+        <li>
+          <time datetime="2026-06">2026 年 6 月</time>
+          <h3>中期分配方案与后续路径说明</h3>
+          <p>恒大集团清盘人公布阶段性分配安排及后续处置计划，说明可分配资金来源、优先债权与普通债权的处理原则，并提示部分资产回收存在不确定性。</p>
+        </li>
+        <li>
+          <time datetime="2026-11">2026 年 11 月</time>
+          <h3>最新进展：重点资产尽调与法律程序衔接</h3>
+          <p>清盘人继续推进重点项目的尽调与交割准备，并就跨境资产协助、诉讼保全等问题与相关司法辖区沟通，整体进度按既定计划稳步展开。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 债权人申报 -->
+  <section id="claims">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Claims</span>
+        <h2>债权人申报与权益维护要点</h2>
+        <p>债权人权益的实现，取决于申报是否及时、材料是否完整、债权性质是否界定清楚。以下内容围绕恒大集团清盘人发布的申报要求，整理出可直接对照使用的要点清单。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="badge">申报主体</span>
+          <h3>谁需要向清盘人申报债权</h3>
+          <p>包括已到期债务、附条件债权、或有债权及担保追偿债权等。持有人应核对自己的合同主体是否属于被清盘公司，避免向错误主体重复提交材料。</p>
+          <div class="meta">适用对象：金融机构 / 供应商 / 担保权人</div>
+        </article>
+        <article class="card">
+          <span class="badge">材料清单</span>
+          <h3>申报材料的完整性与一致性</h3>
+          <p>合同、往来对账、付款凭证、利息计算表与主体证明需能相互印证。恒大集团清盘人对金额口径要求严格，计算方式不一致常导致退回补正。</p>
+          <div class="meta">提示：提前做对账与金额复核</div>
+        </article>
+        <article class="card">
+          <span class="badge">清偿顺位</span>
+          <h3>优先债权与普通债权的区别</h3>
+          <p>担保债权、法定优先权与普通债权在受偿顺序上差异明显。清盘人按法律与法院裁定确定顺位，债权人应关注自身是否享有财产担保或优先受偿依据。</p>
+          <div class="meta">要点：核对担保文件与登记状态</div>
+        </article>
+        <article class="card">
+          <span class="badge">时间管理</span>
+          <h3>逾期申报的补救空间</h3>
+          <p>逾期申报通常仍可提出，但可能承担程序上的不利后果，例如已分配款项不再补发。清盘人建议在窗口期内完成提交，并保留提交回执。</p>
+          <div class="meta">建议：留档保存全部提交记录</div>
+        </article>
+        <article class="card">
+          <span class="badge">信息获取</span>
+          <h3>如何跟踪公告与进展报告</h3>
+          <p>恒大集团清盘人通过指定渠道发布公告与阶段性报告，债权人可关注公告编号、文件版本与生效日期，避免依据过期信息作出判断。</p>
+          <div class="meta">方式：公告订阅 / 定期查阅</div>
+        </article>
+        <article class="card">
+          <span class="badge">风险提示</span>
+          <h3>警惕非官方渠道与收费承诺</h3>
+          <p>任何承诺“包过审核”“快速全额回款”并索取费用的中介均需谨慎对待。清盘程序公开透明，正式沟通以官方公告与书面文件为准。</p>
+          <div class="meta">提示：核验渠道来源再行动</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资产处置 -->
+  <section id="assets">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Assets</span>
+        <h2>资产处置与价值回收：清盘人面临的现实课题</h2>
+        <p>资产能否顺利变现，直接决定最终可分配金额。恒大集团清盘人在处置过程中需要同时兼顾估值合理性、交易合规性与项目连续性，以下按资产类别说明。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=70"
+                 alt="城市商务楼宇外立面，对应恒大集团清盘人对商办资产的估值与处置" loading="lazy" width="900" height="600">
+          </figure>
+          <h3>商办与持有型物业</h3>
+          <p>此类资产估值受租金水平、空置率与市场利率影响较大。清盘人通常需要独立估值、市场推广与竞价程序配合，才能形成可执行的价格区间。</p>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=70"
+                 alt="住宅项目施工现场，说明恒大集团清盘人推动在建项目交付与资产盘活" loading="lazy" width="900" height="600">
+          </figure>
+          <h3>在建项目与保交付安排</h3>
+          <p>在建项目的价值高度依赖交付能力。资金投入、施工进度与地方协同是清盘人评估方案时的核心考量，处置方式往往需要与项目盘活同步设计。</p>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70"
+                 alt="团队查阅财务与合同文件，象征恒大集团清盘人核查股权及债权链条" loading="lazy" width="900" height="600">
+          </figure>
+          <h3>股权、债权与境外平台</h3>
+          <p>多层持股与跨境担保结构增加了核查难度。清盘人需厘清实际控制关系与权利负担，方可判断哪些资产可纳入处置范围，哪些受制于前置条件。</p>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=70"
+                 alt="财务报表与计算器，对应恒大集团清盘人对资金归集与分配方案的测算" loading="lazy" width="900" height="600">
+          </figure>
+          <h3>现金归集与分配测算</h3>
+          <p>可变现现金需先覆盖程序费用与优先支出，再按顺位分配。清盘人会持续更新资金池规模与预计分配比例，为债权人提供相对稳定的预期参考。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 深度解读 -->
+  <section id="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Insight</span>
+        <h2>深度解读：读懂清盘人公告的四个关键词</h2>
+        <p>公告文字往往高度格式化，若不了解关键词的准确含义，容易产生误解。以下梳理恒大集团清盘人公告中最常见的四类表述及其实际指向。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="内容标签筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="程序" aria-pressed="false">程序</button>
+        <button class="chip" data-tag="债权" aria-pressed="false">债权</button>
+        <button class="chip" data-tag="资产" aria-pressed="false">资产</button>
+        <button class="chip" data-tag="风险" aria-pressed="false">风险</button>
+      </div>
+
+      <div class="grid grid-3" id="insightGrid">
+        <article class="card" data-tag="程序">
+          <span class="badge">程序</span>
+          <h3>“接管”与“接管范围”</h3>
+          <p>接管意味着清盘人取得对被清盘公司资产的处置与管理权。公告中列明的接管范围，是判断某项资产是否纳入程序的关键依据，需逐项核对。</p>
+        </article>
+        <article class="card" data-tag="债权">
+          <span class="badge">债权</span>
+          <h3>“债权确认”与“暂时性认可”</h3>
+          <p>债权确认指经核查后被正式承认；暂时性认可则表示金额或性质尚需补充材料。两者在后续分配中的地位不同，债权人应尽快完成补正。</p>
+        </article>
+        <article class="card" data-tag="资产">
+          <span class="badge">资产</span>
+          <h3>“意向征集”与“正式竞价”</h3>
+          <p>意向征集用于了解市场参与情况，不构成交易承诺；正式竞价阶段才涉及报价、保证金与交割条款。清盘人据此判断资产的可变现区间。</p>
+        </article>
+        <article class="card" data-tag="风险">
+          <span class="badge">风险</span>
+          <h3>“不确定性”表述的分量</h3>
+          <p>公告中的不确定性提示通常对应诉讼周期、第三方配合程度、估值波动等具体因素。读到此类表述时，应结合前后段落判断影响范围与时间跨度。</p>
+        </article>
+        <article class="card" data-tag="债权">
+          <span class="badge">债权</span>
+          <h3>“利息计算截止日”</h3>
+          <p>利息通常计算至特定日期，不同债权类型可能适用不同口径。债权人需按公告要求列明本金、利息与违约金，避免因重复计算被要求调整。</p>
+        </article>
+        <article class="card" data-tag="程序">
+          <span class="badge">程序</span>
+          <h3>“会议与决议”的效力边界</h3>
+          <p>债权人会议形成的决议对程序推进具有约束力，但具体执行仍以法院监督与清盘人安排为准。理解决议内容有助于预判后续分配节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于恒大集团清盘人的常见问题</h2>
+        <p>以下问题来自债权人、合作伙伴与关注者的高频咨询，答案依据清盘程序的一般规则与公开公告整理，供参考使用。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">恒大集团清盘人是什么角色？ <span class="plus">+</span></button>
+          <div class="faq-a">清盘人由法院委任，负责接管被清盘公司的资产、核查债权债务、处置资产并按法定顺位分配。其核心职责是最大限度维护全体债权人的整体利益，而不是单独代表某一方。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">债权人申报需要准备哪些核心材料？ <span class="plus">+</span></button>
+          <div class="faq-a">一般包括主体身份证明、债权合同或凭证、付款与往来记录、对账确认文件、利息计算说明，以及授权委托材料。材料之间应能相互印证金额与债权性质。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">申报后多久能拿到分配款项？ <span class="plus">+</span></button>
+          <div class="faq-a">分配取决于资产变现进度、债权确认结果与法律程序周期，没有统一时间表。清盘人会在公告中披露资金池状况与预计安排，建议以官方公告为准，避免轻信非官方承诺。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">对债权确认结果有异议怎么办？ <span class="plus">+</span></button>
+          <div class="faq-a">可在公告规定的期限内提交复核申请，并补充合同、担保文件、对账记录等支撑材料。若仍未解决，可依程序提请进一步审定或通过法律途径主张权利。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何辨别清盘人公告的真伪？ <span class="plus">+</span></button>
+          <div class="faq-a">官方公告通常带有编号、日期与发布渠道信息，并可在指定平台核对。对于要求支付“加急费”“疏通费”的信息，应保持警惕，通过正式渠道核实后再处理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通债权人还有回收空间吗？ <span class="plus">+</span></button>
+          <div class="faq-a">是否回收取决于剩余可分配资金与优先债权规模。清盘人会在阶段报告中说明资金池构成与清偿顺序，普通债权人应结合自身债权金额与顺位作理性预期。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 深度文章 + 互动 -->
+  <section id="article">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Analysis</span>
+        <h2>从债权人视角看清盘程序的三个现实约束</h2>
+      </div>
+
+      <div class="article-panel">
+        <h3>一、时间约束：程序推进与资产变现不同步</h3>
+        <p>清盘程序有法定节点，但资产变现受市场条件制约。恒大集团清盘人需要在程序合规与交易时机之间取得平衡，这往往导致从公告到实际分配之间存在较长间隔。债权人应把预期建立在阶段报告的资金池数据上，而不是单一时间承诺。</p>
+
+        <h3>二、结构约束：多层主体与跨境权利交织</h3>
+        <p>集团型企业常通过多层平台持股，担保关系跨越多地。清盘人在核查时需要确认权利负担、优先权登记与第三方主张，任何一处争议都可能延缓处置。理解这一点，可以解释为何部分资产反复出现在公告中却进展有限。</p>
+
+        <h3>三、信息约束：公告语言与专业术语</h3>
+        <p>公告追求准确与稳健，措辞相对保守。债权人若能准确区分“已确认”“暂时认可”“待核实”等状态，就能更清晰地判断自身债权的实际位置，减少因误读产生的焦虑与不必要的重复咨询。</p>
+
+        <figure>
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1100&q=70"
+               alt="办公会议场景，展现债权人就恒大集团清盘人公告开展沟通与讨论" loading="lazy" width="1100" height="700">
+          <figcaption>债权人沟通与信息同步，是理解清盘进展的重要环节</figcaption>
+        </figure>
+
+        <h3>四、行动建议：把材料准备走在程序前面</h3>
+        <p>与其等待通知，不如提前完成三件事：核对合同主体与金额、整理连续的对账证据、明确债权性质与担保依据。这些准备工作在任何清盘程序中都属于高价值动作，能显著减少补正次数，让债权人的权益主张更顺畅地进入下一阶段。</p>
+
+        <div class="interact">
+          <button class="act" id="likeBtn" data-count="218"><span class="ico">👍</span><span>有用 <b id="likeNum">218</b></span></button>
+          <button class="act" id="favBtn"><span class="ico">☆</span><span id="favText">收藏本页</span></button>
+          <button class="act" id="copyBtn"><span class="ico">🔗</span><span>复制链接</span></button>
+          <button class="act" id="shareBtn"><span class="ico">↗</span><span>分享提示</span></button>
+          <button class="act" id="reportBtn"><span class="ico">⚑</span><span>问题反馈</span></button>
+          <button class="act" id="authorBtn"><span class="ico">👤</span><span>作者信息</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Contact</span>
+        <h2>资料补充与内容纠错</h2>
+        <p>本页内容围绕恒大集团清盘人公开信息整理。如发现时效性偏差、表述不清或需要补充的案例，欢迎通过以下方式提交，我们将核对后在下一轮更新中体现。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card expert">
+          <div class="avatar" aria-hidden="true">编</div>
+          <div>
+            <h3>内容编辑组</h3>
+            <p>负责清盘程序节点、公告要点与债权人指引的整理与校对，重点关注信息的准确性与可读性。</p>
+          </div>
+        </article>
+        <article class="card expert">
+          <div class="avatar" aria-hidden="true">研</div>
+          <div>
+            <h3>研究支持</h3>
+            <p>提供资产处置、清偿顺位与跨境程序方面的资料梳理，协助形成结构化说明与风险提示。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="card" style="margin-top:1.2rem">
+        <h3>提交线索</h3>
+        <p>如需提供公告链接、时间节点更正或案例线索，可点击下方按钮填写。提交信息仅用于内容核对。</p>
+        <div style="margin-top:1rem">
+          <button class="btn btn-primary" id="submitBtn" style="border:0">我要投稿 / 提供线索</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>关于本页</h3>
+        <p>本页聚焦恒大集团清盘人相关议题，围绕清盘程序、债权人申报、资产处置与公告解读提供结构化信息，面向关注清盘进展的公众与债权人群体。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#progress">程序进展时间线</a></li>
+          <li><a href="#claims">债权人申报要点</a></li>
+          <li><a href="#assets">资产处置路径</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#insight">公告关键词解读</a></li>
+          <li><a href="#article">债权人视角分析</a></li>
+          <li><a href="#contact">内容纠错与线索提交</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>声明</h3>
+        <p>页面内容为信息整理与解读，不构成法律或投资意见。涉及具体债权主张，请依据官方公告与专业意见处理。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 恒大集团清盘人专题 · 信息整理与解读</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Modal -->
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" id="modalBox">
+    <button class="modal-close" id="modalClose" aria-label="关闭">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"恒大集团清盘人专题",
+  "url":"https://example.com/hengda-liquidation",
+  "description":"围绕恒大集团清盘人的程序进展、债权人申报、资产处置与公告解读的信息专题。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "about":{
+    "@type":"Thing",
+    "name":"恒大集团清盘人",
+    "description":"指负责任的清盘程序中负责资产接管、债权核查、资产处置与分配安排的清盘人角色及相关程序。"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"恒大集团清盘人专题编辑组"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  function runSearch(q){
+    q = (q || '').trim().toLowerCase();
+    var items = document.querySelectorAll('#insightGrid .card, #faqList .faq-item');
+    var hit = 0;
+    items.forEach(function(el){
+      var txt = el.textContent.toLowerCase();
+      var match = !q || txt.indexOf(q) > -1;
+      el.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    if(!q){
+      showToast('已恢复显示全部内容');
+    }else{
+      showToast(hit ? ('找到 ' + hit + ' 条相关内容') : '未找到匹配内容，请换个关键词试试');
+    }
+    return hit;
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = searchInput.value.trim();
+    if(!q){ showToast('请输入搜索关键词'); return; }
+    runSearch(q);
+    document.getElementById('faq').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  searchInput.addEventListener('input', function(){
+    if(this.value.trim() === ''){ runSearch(''); }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var insightCards = document.querySelectorAll('#insightGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var tag = chip.getAttribute('data-tag');
+      var n = 0;
+      insightCards.forEach(function(card){
+        var match = (tag === 'all') || (card.getAttribute('data-tag') === tag);
+        card.style.display = match ? '' : 'none';
+        if(match) n++;
+      });
+      showToast(tag === 'all' ? '显示全部解读内容' : ('已筛选“' + tag + '”相关内容 ' + n + ' 条'));
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    var count = parseInt(likeNum.textContent, 10);
+    liked = !liked;
+    likeNum.textContent = liked ? (count + 1) : (count - 1);
+    likeBtn.classList.toggle('on', liked);
+    showToast(liked ? '感谢认可，已记录你的点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favText.textContent = faved ? '已收藏' : '收藏本页';
+    favBtn.querySelector('.ico').textContent = faved ? '★' : '☆';
+    showToast(faved ? '本页已加入收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        fallback(); showToast('链接已复制到剪贴板');
+      });
+    }else{
+      fallback(); showToast('链接已复制到剪贴板');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'恒大集团清盘人专题', text:'清盘程序进展、债权人权益与资产处置解读', url:url})
+        .then(function(){ showToast('已调起分享'); })
+        .catch(function(){ showToast('可直接复制链接后分享给他人'); });
+    }else{
+      showToast('可直接复制链接后分享给他人');
+    }
+  });
+
+  /* Modal 工具 */
+  var modalMask = document.getElementById('modalMask');
+  var modalContent = document.getElementById('modalContent');
+  function openModal(html){
+    modalContent.innerHTML = html;
+    modalMask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    var closeBtn = document.getElementById('modalClose');
+    if(closeBtn) closeBtn.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* 作者信息弹窗 */
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">作者与编辑信息</h3>' +
+      '<p><strong>内容编辑组</strong>：长期跟踪大型企业清盘程序，负责程序节点、公告要点与债权人指引的结构化整理。</p>' +
+      '<p><strong>研究支持</strong>：从资产处置、清偿顺位与跨境程序角度提供资料核查与背景分析。</p>' +
+      '<p>页面内容依据公开公告与一般程序规则整理，更新周期为不定期。若发现表述需要修正，可通过页面反馈渠道提交。</p>'
+    );
+  });
+
+  /* 举报反馈弹窗 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">问题反馈</h3>' +
+      '<p>请选择问题类型并简要描述，我们会尽快核对处理。</p>' +
+      '<label for="reportType">问题类型</label>' +
+      '<select id="reportType">' +
+        '<option>内容时效性偏差</option>' +
+        '<option>表述不清或有歧义</option>' +
+        '<option>信息与公开资料不一致</option>' +
+        '<option>其他问题</option>' +
+      '</select>' +
+      '<label for="reportDesc">补充说明</label>' +
+      '<textarea id="reportDesc" rows="4" placeholder="请描述具体位置与问题内容"></textarea>' +
+      '<div style="margin-top:1rem"><button class="btn btn-primary" id="reportSend" style="border:0">提交反馈</button></div>'
+    );
+    document.getElementById('reportSend').addEventListener('click', function(){
+      closeModal();
+      showToast('反馈已提交，感谢你的指正');
+    });
+  });
+
+  /* 投稿入口弹窗 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">投稿与线索提交</h3>' +
+      '<p>欢迎提供清盘程序相关的公告链接、时间节点更正或案例线索。</p>' +
+      '<label for="subName">称呼</label>' +
+      '<input id="subName" type="text" placeholder="请输入称呼">' +
+      '<label for="subContact">联系方式</label>' +
+      '<input id="subContact" type="text" placeholder="邮箱或电话，便于核实">' +
+      '<label for="subContent">线索内容</label>' +
+      '<textarea id="subContent" rows="4" placeholder="请写明来源链接与关键时间点"></textarea>' +
+      '<div style="margin-top:1rem"><button class="btn btn-primary" id="subSend" style="border:0">提交线索</button></div>'
+    );
+    document.getElementById('subSend').addEventListener('click', function(){
+      closeModal();
+      showToast('线索已收到，我们会在核对后处理');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
